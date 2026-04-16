@@ -1,7 +1,7 @@
 while True:
     print("Menu")
     print("1. A pangkat B")
-    print("2. Hitung deret")
+    print("2. Hitung N")
     print("0. Keluar")
 
     pilihan = int(input("Pilih: "))
